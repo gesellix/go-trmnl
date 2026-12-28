@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/emersion/go-ical v0.0.0-20261112170022-46c5b53a1723
-	github.com/emersion/go-webdav v0.8.1
+	github.com/emersion/go-webdav v0.8.2
 	github.com/fogleman/gg v1.3.0
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/prometheus/client_golang v1.25.0
